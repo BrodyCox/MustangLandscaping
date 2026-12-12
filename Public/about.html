@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About — Mustang Landscaping</title>
+  <link rel="stylesheet" href="/css/style.css"/>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo"><span>Mustang</span> Landscaping</a>
+      <ul class="nav-links">
+        <li><a href="/services">Services</a></li>
+        <li><a href="/about" class="active">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+      <button class="nav-hamburger" onclick="document.getElementById('mobileMenu').classList.toggle('open')">&#9776;</button>
+    </div>
+    <ul class="nav-mobile" id="mobileMenu">
+      <li><a href="/services">Services</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-hero">
+    <h1>Who We Are</h1>
+    <p>A Christian lawn care company run by local students.</p>
+  </div>
+
+  <section class="about-story">
+    <div class="container">
+      <div class="about-story-grid">
+
+        <div class="about-photo-stack">
+          <div class="about-photo-main">
+            <img src="/images/brody.jpg"
+            alt="Brody and Nathan Cox"
+            style="width:100%;border-radius:12px;aspect-ratio:3/4;object-fit:cover;"
+            />
+          </div>
+          <div class="about-photo-secondary">
+            <img src="/images/brothers.jpg"
+            alt="Brody Cox, Graham Gerberich, and Benjamin Bryant"
+            style="width:100%;height:100%;object-fit:cover;"
+            />
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-eyebrow">Our Company</span>
+          <h1>Why Mustang Landscaping?</h1>
+
+          <p class="lead">
+            We are a lawn care company run by former and current Wake County Public School System students focused on quality service and doing good in the community.
+          </p>
+
+          <p>Our company is built on employing local students, encouraging hard work done well, and learning.</p>
+
+          <p>Our goal is to benefit our customers through excellent service, our employees through experience, and our community through charitable donations.</p>
+
+          <h3>Our Resume</h3>
+          <p>The founder of Mustang Landscaping has experience in lawn care through working at a local golf course, Knights Play, which inspired him to start the company.
+            Employees are trained on the job, on the equipment used by Mustang Landscaping. With at home and professional experience, we're confident you'll be
+            satisfied with the service you receive. With flexible scheduling options, we encourage you to give us a try; we're sure you'll be happy with the results.
+          </p>
+
+          <h3>Our Team</h3>
+          <p>This is a company focused on community. Starting with two brothers, and growing to include other local students, we pledge to only hire current or former Wake County Public School System students.</p>
+
+          <div style="margin-top:2rem; display:flex; gap:1rem; flex-wrap:wrap;">
+            <a href="/services" class="btn btn-primary">Our Services</a>
+            <a href="/contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="charity" class="dark-section">
+    <div class="container">
+      <div class="dark-inner">
+        <div class="dark-text">
+          <span class="section-eyebrow" style="color:rgba(255,255,255,.4)">Giving Back</span>
+          <h2>Charity Pledge</h2>
+          <p>Mustang Landscaping pledges to donate 10% of profits to charity. Half of which will be allocated for a local charity, Food Bank of Central and Eastern North Carolina, and the other half going to Compassion International, one of the world's most effective poverty-fighting charities. The food bank branch servicing our region directly impacts the local area by providing meals to families in need, helping our local community. Compassion International is a child-focused poverty relief program operating through local churches, which is perfect for our Christian values, allowing us to help communities internationally.</p>
+          <p>"Give generously to them and do so without a grudging heart; then because of this the Lord your God will bless you in all your work and in everything you put your hand to." — Deuteronomy 15:10</p>
+        </div>
+        <div class="dark-stat">
+          <span class="dark-number">10%</span>
+          <p>of profits donated</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:3rem 1.5rem; text-align:center; background:var(--cream);">
+    <a href="/services" class="btn btn-primary btn-lg">View Our Services</a>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0; justify-content:center;">
+        <span>&copy; 2026 Mustang Landscaping</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
